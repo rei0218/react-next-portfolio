@@ -1,3 +1,4 @@
+// cspell:ignore MICROCMS
 const domain = process.env.MICROCMS_SERVICE_DOMAIN?.trim();
 const key = process.env.MICROCMS_API_KEY?.trim();
 if (!domain || !key || !/^[a-z0-9-]+$/.test(domain)) {
